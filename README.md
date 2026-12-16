@@ -4,11 +4,14 @@ Instaladores oficiais do FlashHitX Desktop.
 
 ## Download
 
-- macOS: `FlashHitX-0.1.0-desktop-icon.dmg`
-- Windows: `FlashHitX-0.1.0-desktop-icon.zip`
+- macOS (atualizado): `FlashHitX-0.1.1-dashboard-sync.dmg`
+- macOS (ZIP): `FlashHitX-0.1.1-dashboard-sync.zip`
+
+O instalador 0.1.1 corrige a sincronização do dashboard após cards criados por
+integrações MCP/IA. O Windows será publicado no próximo build multiplataforma.
 
 Para macOS, abra o DMG e arraste o FlashHitX para a pasta Aplicativos.
-No Windows, extraia o ZIP e execute o aplicativo.
+Para o ZIP do macOS, extraia o arquivo e abra o `FlashHitX.app`.
 
 Os arquivos `SHA256SUMS` permitem validar a integridade dos downloads.
 
