@@ -4,12 +4,13 @@ Instaladores oficiais do FlashHitX Desktop.
 
 ## Download
 
-- macOS (atualizado): `FlashHitX-0.1.8-delete-cards.dmg`
+- macOS (atualizado): `FlashHitX-0.1.9-long-card-layout.dmg`
 - macOS (ZIP): `FlashHitX-0.1.1-dashboard-sync.zip`
 
-O instalador 0.1.8 mantém o card atual estável durante a sessão, bloqueia
-avaliações duplicadas, usa intervalos adaptativos e permite excluir cards
-diretamente durante o estudo. O Windows será publicado no próximo build multiplataforma.
+O instalador 0.1.9 mantém o card atual estável durante a sessão, bloqueia
+avaliações duplicadas, usa intervalos adaptativos, permite excluir cards e
+mantém o botão de resposta visível em textos longos. O Windows será publicado
+no próximo build multiplataforma.
 
 Para macOS, abra o DMG e arraste o FlashHitX para a pasta Aplicativos.
 Para o ZIP do macOS, extraia o arquivo e abra o `FlashHitX.app`.
