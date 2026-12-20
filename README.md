@@ -4,16 +4,17 @@ Instaladores oficiais do FlashHitX Desktop.
 
 ## Download
 
-- macOS (atualizado): `FlashHitX-0.2.5-outbox-nonblocking.dmg`
+- macOS (atualizado): `FlashHitX-0.2.6-outbox-recovery.dmg`
 - macOS (ZIP): `FlashHitX-0.1.1-dashboard-sync.zip`
 
-O instalador 0.2.5 mantém o card atual estável durante a sessão, bloqueia
+O instalador 0.2.6 mantém o card atual estável durante a sessão, bloqueia
 avaliações duplicadas, usa intervalos adaptativos, permite excluir cards e
 mantém o botão de resposta visível em textos longos, com rolagem interna para
 perguntas e respostas extensas. O dashboard também exibe retenção, desempenho
 por deck e cards mais difíceis, sincroniza corretamente as revisões e renova automaticamente
 o token expirado antes de reenviar eventos pendentes, processa a fila em lotes e
-não bloqueia o dashboard enquanto sincroniza. O Windows será publicado
+não bloqueia o dashboard enquanto sincroniza e recupera eventos pendentes após
+um login válido. O Windows será publicado
 no próximo build multiplataforma.
 
 Para macOS, abra o DMG e arraste o FlashHitX para a pasta Aplicativos.
