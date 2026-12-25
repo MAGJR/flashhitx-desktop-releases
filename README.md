@@ -4,10 +4,10 @@ Instaladores oficiais do FlashHitX Desktop.
 
 ## Download
 
-- macOS (atualizado): `FlashHitX-0.2.7-report-refresh.dmg`
+- macOS (atualizado): `FlashHitX-0.2.8-singleflight-auth.dmg`
 - macOS (ZIP): `FlashHitX-0.1.1-dashboard-sync.zip`
 
-O instalador 0.2.7 mantém o card atual estável durante a sessão, bloqueia
+O instalador 0.2.8 mantém o card atual estável durante a sessão, bloqueia
 avaliações duplicadas, usa intervalos adaptativos, permite excluir cards e
 mantém o botão de resposta visível em textos longos, com rolagem interna para
 perguntas e respostas extensas. O dashboard também exibe retenção, desempenho
